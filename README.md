@@ -1,1 +1,5 @@
-# python-homewok-1
+name = ("your name:")
+name = input("Введите ваше имя: ") 
+age = int(input("Введите ваш возраст: ")) 
+city = input("Введите ваш город: ") 
+print(f"Привет, {name}! Тебе {age} лет и ты живёшь в городе {city}.")
